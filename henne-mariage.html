@@ -61,7 +61,8 @@ svg{display:block}
 .env-back{position:absolute;inset:0;z-index:1;border-radius:6px;background:var(--trellis),linear-gradient(var(--emerald-2),var(--emerald-3));box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .letter{position:absolute;left:6%;right:6%;top:6%;bottom:5%;z-index:2;display:grid;justify-items:center;align-content:start;gap:2px;padding:18px 14px;background:var(--pearl);border-radius:3px;box-shadow:0 2px 10px rgba(0,0,0,.25);color:var(--emerald);transition:transform 1.05s cubic-bezier(.2,.7,.2,1) .75s}
 .letter::before{content:"";position:absolute;inset:7px;border:1px solid var(--line);pointer-events:none}
-.letter .l-medal{width:38px;color:var(--gold)}
+.letter .l-medal{width:30px;color:var(--gold)}
+.letter .l-date{font-style:italic;font-size:15px;line-height:1.2;color:var(--muted)}
 .letter .l-names{font-family:var(--script);font-size:clamp(27px,7.6vw,33px);line-height:1.15}
 .env-front{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 10% 7%;border-radius:6px;background:linear-gradient(160deg,#f6eedc,#e7d9bb);clip-path:polygon(0 0,50% 46%,100% 0,100% 100%,0 100%)}
 .env-front .to{font-style:italic;font-size:16px;color:var(--muted);line-height:1.2}
@@ -74,7 +75,7 @@ svg{display:block}
 .intro-hint{position:relative;font-style:italic;font-size:18px;color:rgba(245,240,230,.72)}
 .env-chk:checked + .intro .seal{opacity:0;transform:translate(-50%,-50%) scale(.6);animation:none}
 .env-chk:checked + .intro .env-flap{transform:rotateX(180deg);z-index:1}
-.env-chk:checked + .intro .letter{transform:translateY(-64%)}
+.env-chk:checked + .intro .letter{transform:translateY(-70%)}
 .env-chk:checked + .intro .intro-hint{opacity:0;transition:opacity .3s}
 
 /* ───── Hero ───── */
@@ -217,6 +218,7 @@ svg{display:block}
 @media (min-width:760px){.sec{padding:120px 24px}.hero{padding:72px 24px 100px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.st{opacity:1}.env-chk:checked + .intro{display:none}}
 
+.footer .share{margin-top:30px}
 @keyframes gone{to{opacity:0;visibility:hidden}}
 html:not(.js) .cd-label,html:not(.js) .countdown{display:none}
 
@@ -258,7 +260,7 @@ html:not(.js) .cd-label,html:not(.js) .countdown{display:none}
   <p class="intro-kicker" id="introKicker">Henné Time &amp; Mariage</p>
   <label class="env" for="o-env" aria-label="Ouvrir l’invitation">
     <div class="env-back"></div>
-    <div class="letter" aria-hidden="true"><div class="l-medal" data-medal=""><svg viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><use href="#rosace"></use></svg></div><p class="l-names" id="letterNames">Adja Woury<br>&amp; Kemba</p></div>
+    <div class="letter" aria-hidden="true"><div class="l-medal" data-medal=""><svg viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><use href="#rosace"></use></svg></div><p class="l-date" id="letterDate">25 et 26 décembre 2026</p><p class="l-names" id="letterNames">Adja Woury<br>&amp; Kemba</p></div>
     <div class="env-front"><span class="to" id="envTo">Vous êtes invité(e)</span><span class="to-name" id="envName">Adja Woury &amp; Kemba</span></div>
     <div class="env-flap"></div>
     <span class="seal" aria-hidden="true"><span>A<small>&amp;</small>K</span></span>
@@ -293,11 +295,11 @@ html:not(.js) .cd-label,html:not(.js) .countdown{display:none}
       <g transform="translate(130 15) scale(.13)"><use href="#rosace"></use></g></svg></div>
       </div>
       <p class="cd-label">Rendez-vous dans</p>
-      <div class="countdown" id="countdown" aria-label="Compte à rebours" data-start="2026-12-25" data-end="2026-12-26"><div><b>11</b><small>jours</small></div><div><b>11</b><small>heures</small></div><div><b>27</b><small>minutes</small></div><div><b>48</b><small>secondes</small></div></div>
+      <div class="countdown" id="countdown" aria-label="Compte à rebours" data-start="2026-12-25" data-end="2026-12-26"><div><b>10</b><small>jours</small></div><div><b>19</b><small>heures</small></div><div><b>32</b><small>minutes</small></div><div><b>56</b><small>secondes</small></div></div>
       <p class="cal-label">Ajoutez la date à votre agenda</p>
       <div class="cal">
         <a class="btn-line" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Henn%C3%A9%20Time%20%26%20Mariage%2C%20Adja%20Woury%20%26%20Kemba&amp;dates=20261225/20261227&amp;ctz=Africa/Dakar&amp;location=La%20maison%2C%20Rond-point%20de%20Ngor%2C%20juste%20avant%20L%E2%80%99AURA%20Lounge%2C%20Almadies%2C%20Dakar%20%2F%20La%20mosqu%C3%A9e%2C%20Rue%20Philip%20Morris%20(rue%20NG%2096)%2C%20route%20de%20l%E2%80%99A%C3%A9roport%2C%20Ngor%2C%20Dakar&amp;details=Vendredi%2025%20d%C3%A9cembre%20%3A%20Henn%C3%A9%20Time%2C%20La%20maison%2C%20Rond-point%20de%20Ngor%2C%20juste%20avant%20L%E2%80%99AURA%20Lounge%2C%20Almadies%2C%20Dakar%0ASamedi%2026%20d%C3%A9cembre%20%3A%20Mariage%20religieux%2C%20La%20mosqu%C3%A9e%2C%20Rue%20Philip%20Morris%20(rue%20NG%2096)%2C%20route%20de%20l%E2%80%99A%C3%A9roport%2C%20Ngor%2C%20Dakar%0ASamedi%2026%20d%C3%A9cembre%20%3A%20R%C3%A9ception%2C%20La%20maison%2C%20Rond-point%20de%20Ngor%2C%20juste%20avant%20L%E2%80%99AURA%20Lounge%2C%20Almadies%2C%20Dakar">Google Agenda</a>
-        <a class="btn-line" id="ics" download="invitation.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FInvitation%20mariage%2F%2FFR%0D%0ACALSCALE%3AGREGORIAN%0D%0AMETHOD%3APUBLISH%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aadjawourykemba-20261225-0%40invitation%0D%0ADTSTAMP%3A20261213T123211Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20261225%0D%0ADTEND%3BVALUE%3DDATE%3A20261226%0D%0ASUMMARY%3AHenn%C3%A9%20Time%20%3A%20Adja%20Woury%20%26%20Kemba%0D%0ALOCATION%3ALa%20maison%5C%2C%20Rond-point%20de%20Ngor%5C%2C%20juste%20avant%20L%E2%80%99AURA%20Lounge%5C%2C%20Almadies%5C%2C%20Dakar%0D%0ADESCRIPTION%3A%0D%0AEND%3AVEVENT%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aadjawourykemba-20261226-1%40invitation%0D%0ADTSTAMP%3A20261213T123211Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20261226%0D%0ADTEND%3BVALUE%3DDATE%3A20261227%0D%0ASUMMARY%3AMariage%20religieux%20%3A%20Adja%20Woury%20%26%20Kemba%0D%0ALOCATION%3ALa%20mosqu%C3%A9e%5C%2C%20Rue%20Philip%20Morris%20(rue%20NG%2096)%5C%2C%20route%20de%20l%E2%80%99A%C3%A9roport%5C%2C%20Ngor%5C%2C%20Dakar%0D%0ADESCRIPTION%3A%0D%0AEND%3AVEVENT%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aadjawourykemba-20261226-2%40invitation%0D%0ADTSTAMP%3A20261213T123211Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20261226%0D%0ADTEND%3BVALUE%3DDATE%3A20261227%0D%0ASUMMARY%3AR%C3%A9ception%20%3A%20Adja%20Woury%20%26%20Kemba%0D%0ALOCATION%3ALa%20maison%5C%2C%20Rond-point%20de%20Ngor%5C%2C%20juste%20avant%20L%E2%80%99AURA%20Lounge%5C%2C%20Almadies%5C%2C%20Dakar%0D%0ADESCRIPTION%3A%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR">iPhone ou Outlook</a>
+        <a class="btn-line" id="ics" download="invitation.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2FInvitation%20mariage%2F%2FFR%0D%0ACALSCALE%3AGREGORIAN%0D%0AMETHOD%3APUBLISH%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aadjawourykemba-20261225-0%40invitation%0D%0ADTSTAMP%3A20261214T042703Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20261225%0D%0ADTEND%3BVALUE%3DDATE%3A20261226%0D%0ASUMMARY%3AHenn%C3%A9%20Time%20%3A%20Adja%20Woury%20%26%20Kemba%0D%0ALOCATION%3ALa%20maison%5C%2C%20Rond-point%20de%20Ngor%5C%2C%20juste%20avant%20L%E2%80%99AURA%20Lounge%5C%2C%20Almadies%5C%2C%20Dakar%0D%0ADESCRIPTION%3A%0D%0AEND%3AVEVENT%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aadjawourykemba-20261226-1%40invitation%0D%0ADTSTAMP%3A20261214T042703Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20261226%0D%0ADTEND%3BVALUE%3DDATE%3A20261227%0D%0ASUMMARY%3AMariage%20religieux%20%3A%20Adja%20Woury%20%26%20Kemba%0D%0ALOCATION%3ALa%20mosqu%C3%A9e%5C%2C%20Rue%20Philip%20Morris%20(rue%20NG%2096)%5C%2C%20route%20de%20l%E2%80%99A%C3%A9roport%5C%2C%20Ngor%5C%2C%20Dakar%0D%0ADESCRIPTION%3A%0D%0AEND%3AVEVENT%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aadjawourykemba-20261226-2%40invitation%0D%0ADTSTAMP%3A20261214T042703Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20261226%0D%0ADTEND%3BVALUE%3DDATE%3A20261227%0D%0ASUMMARY%3AR%C3%A9ception%20%3A%20Adja%20Woury%20%26%20Kemba%0D%0ALOCATION%3ALa%20maison%5C%2C%20Rond-point%20de%20Ngor%5C%2C%20juste%20avant%20L%E2%80%99AURA%20Lounge%5C%2C%20Almadies%5C%2C%20Dakar%0D%0ADESCRIPTION%3A%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR">iPhone ou Outlook</a>
       </div>
     </div>
   </section>
@@ -420,6 +422,7 @@ html:not(.js) .cd-label,html:not(.js) .countdown{display:none}
     <div class="f-seal" id="fSeal" aria-hidden="true"><span>A<small>&amp;</small>K</span></div>
     <p class="sig" id="sig">Adja Woury &amp;&nbsp;Kemba</p>
     <p class="tag" id="tag">Adja Woury Yade &amp; Kemba Sey</p>
+    <a class="btn-line share" href="https://wa.me/?text=Vous%20%C3%AAtes%20invit%C3%A9%28e%29%20au%20Henn%C3%A9%20Time%20et%20au%20mariage%20d%E2%80%99Adja%20Woury%20%26%20Kemba%2C%20les%2025%20et%2026%20d%C3%A9cembre%202026%20%C3%A0%20Dakar.%20Votre%20invitation%20%3A%20https%3A//adja-kemba.vercel.app/henne-mariage" target="_blank" rel="noopener">Partager l’invitation sur WhatsApp</a>
     <p class="credit">Réalisé par <a href="https://datwiseconsulting.com" target="_blank" rel="noopener">Datwise</a></p>
   </footer>
 </main>
